@@ -1,0 +1,85 @@
+========================================
+   구구단 산성비 게임 - GitHub 배포 가이드
+========================================
+
+✅ 배포 준비 완료!
+
+아래 명령어를 순서대로 실행하세요:
+
+========================================
+1단계: Git 저장소 초기화
+========================================
+
+PowerShell 또는 명령 프롬프트에서:
+
+cd C:\Users\LEEJUNGSEO\Desktop\989\gugudan-game
+git init
+git add .
+git commit -m "Initial commit: 구구단 산성비 게임"
+
+========================================
+2단계: GitHub에 저장소 만들기
+========================================
+
+1. 브라우저에서 https://github.com 접속
+2. 로그인
+3. 오른쪽 위 + 버튼 → "New repository" 클릭
+4. Repository name: gugudan-game
+5. Public 선택
+6. Create repository 클릭
+
+========================================
+3단계: GitHub에 코드 푸시
+========================================
+
+GitHub에서 보여주는 명령어를 복사하거나
+아래 명령어에서 "YOUR_USERNAME"을 본인 GitHub 아이디로 변경:
+
+git remote add origin https://github.com/YOUR_USERNAME/gugudan-game.git
+git branch -M main
+git push -u origin main
+
+예시:
+git remote add origin https://github.com/leejungseo/gugudan-game.git
+git branch -M main
+git push -u origin main
+
+========================================
+4단계: GitHub Pages 활성화
+========================================
+
+1. GitHub 저장소 페이지에서 "Settings" 탭 클릭
+2. 왼쪽 메뉴 "Pages" 클릭
+3. "Source" → "GitHub Actions" 선택
+4. 저장
+
+========================================
+5단계: 배포 완료 확인
+========================================
+
+GitHub 저장소의 "Actions" 탭에서
+배포 진행 상황을 확인할 수 있습니다.
+
+배포가 완료되면 다음 주소로 접속:
+
+https://YOUR_USERNAME.github.io/gugudan-game/
+
+예시:
+https://leejungseo.github.io/gugudan-game/
+
+========================================
+💡 코드 수정 후 재배포
+========================================
+
+git add .
+git commit -m "업데이트 내용"
+git push
+
+자동으로 재배포됩니다!
+
+========================================
+🎉 완료!
+========================================
+
+자세한 내용은 "배포가이드.md" 파일을 참고하세요!
+
